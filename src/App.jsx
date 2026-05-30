@@ -22,7 +22,7 @@ export default function App() {
             <div className="mt-8 flex flex-wrap gap-4">
 
   <a
-    href="https://wa.me/628123456789"
+    href="https://wa.me/6287775075006"
     target="_blank"
     className="bg-green-500 text-white px-5 py-3 rounded-2xl font-bold hover:scale-105 transition"
   >
